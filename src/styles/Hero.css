@@ -1,0 +1,52 @@
+.hero-section {
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background: radial-gradient(circle, #1a1a1a 0%, #000 100%);
+  padding: 20px;
+}
+
+.hero-content {
+  z-index: 2;
+  max-width: 800px;
+}
+
+.hero-badge {
+  color: var(--primary-gold);
+  border: 1px solid var(--primary-gold);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  margin-top: 20px;
+  color: #fff;
+}
+
+.hero-title span {
+  color: var(--primary-gold);
+  font-style: italic;
+}
+
+.hero-slogan {
+  color: var(--soft-gold);
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.hero-divider {
+  margin: 20px 0;
+  color: var(--primary-gold);
+}
+
+.hero-description {
+  color: #888;
+  line-height: 1.6;
+}

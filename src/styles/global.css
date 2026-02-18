@@ -1,0 +1,29 @@
+:root {
+  --primary-gold: #d4af37;
+  --soft-gold: #f9e29d;
+  --deep-black: #0a0a0a;
+  --dark-gray: #1a1a1a;
+  --glass: rgba(255, 255, 255, 0.05);
+  --gold-gradient: linear-gradient(135deg, #d4af37 0%, #f9e29d 50%, #b8860b 100%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Playfair Display', serif; /* Premium font recommended */
+}
+
+body {
+  background-color: var(--deep-black);
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 20%),
+    radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 20%);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}

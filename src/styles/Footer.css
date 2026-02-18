@@ -1,0 +1,62 @@
+.footer {
+  background: #050505;
+  padding: 50px 20px;
+  border-top: 1px solid #222;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer-content h3 {
+  color: var(--primary-gold);
+  margin-bottom: 15px;
+}
+
+.footer-content p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.contacts {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.contacts p {
+  color: var(--soft-gold);
+  font-weight: bold;
+}
+
+.dev-credit {
+  border-top: 1px solid #111;
+  padding-top: 20px;
+  font-size: 0.8rem;
+  color: #444;
+}
+.contact-link {
+  color: var(--soft-gold); /* Golden color jo humne root mein define kiya tha */
+  text-decoration: none; /* Underline khatam karne ke liye */
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-link:hover {
+  color: #fff; /* Hover par white glow */
+  transform: translateY(-2px); /* Chota sa animation effect */
+  text-shadow: 0 0 10px var(--primary-gold);
+}
+
+/* Contacts container ko align karne ke liye */
+.contacts {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 30px;
+  flex-wrap: wrap; /* Mobile par numbers ek ke niche ek aa jayenge */
+}

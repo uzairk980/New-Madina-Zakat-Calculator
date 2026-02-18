@@ -1,0 +1,78 @@
+.calculator-container {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.calc-card {
+  background: var(--dark-gray);
+  border: 1px solid var(--primary-gold);
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5), 0 0 20px rgba(212, 175, 55, 0.1);
+}
+
+.section-title {
+  color: var(--primary-gold);
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--soft-gold);
+  font-size: 0.9rem;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #444;
+  color: white;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--primary-gold);
+}
+
+.calc-btn {
+  background: var(--gold-gradient);
+  border: none;
+  padding: 15px 25px;
+  font-weight: bold;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.result-card {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(212, 175, 55, 0.1);
+  border: 1px dashed var(--primary-gold);
+  border-radius: 12px;
+  animation: fadeIn 0.5s ease;
+}
+
+.zakat-total h3 {
+  color: var(--primary-gold);
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
